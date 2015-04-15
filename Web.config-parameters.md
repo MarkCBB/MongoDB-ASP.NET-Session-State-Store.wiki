@@ -1,0 +1,83 @@
+# Parameters detail
+
+Following you have a XML that sets all parameters to the default value. Next the description of all of them:
+
+```xml
+    <system.web>
+    (...)
+    <sessionState mode="Custom" customProvider="MongoSessionStateProvider">
+      <providers>
+        <add name="MongoSessionStateProvider"
+             type="MongoSessionStateStore.MongoSessionStateStore"
+             connectionStringName="MongoSessionServices"
+             maxUpsertAttempts="220"
+             msWaitingForAttempt="500"
+             AutoCreateTTLIndex="true"
+             WriteConcern="W1"
+             Journal="false" />
+      </providers>
+    </sessionState>
+    (...)
+    </system.web>
+```
+
+## name
+The name of the session state provider.
+
+* Default value: "MongoSessionStateProvider".
+* Required: yes.
+
+## type
+The full name of the type (namespace + class) that implements the provider. Is not recommended to change this value unless if you adapt the implementation by your own.
+
+* Default value: "MongoSessionStateStore.MongoSessionStateStore".
+* Required: yes.
+
+## connectionStringName
+The connection string name defined in the connectionStrings section.
+
+* Default value: "MongoSessionServices".
+* Required: yes.
+
+## maxUpsertAttempts
+Is the max number of attempts that will try to send an upsert to a replicaSet in case of primary elections. This parameter is used in combination with msWaitingForAttempt parameter.
+
+* Default value: 220.
+* Required: no.
+
+## msWaitingForAttempt
+Is the time in milliseconds that the session provider will wait in each retry when MongoDB is unavailable. This could occurs in a replica set election process and other cases. If you are not working in a replica set environment the pause and retry attempts will produce by the same way, giving the opportunity to do some short administration tasks in a single server (i.e. server restart).
+
+* Default value: 500.
+* Required: no.
+
+> **Please note**: The combination of maxUpsertAttempts and msWaitingForAttempt will define the max amount of time that one client request can be alive in the server. The default value for executionTimeout parameter in ASP.NET application is 110 seconds. So if we retry each 500 milliseconds during 220 retries means that we'll be retrying during 110 seconds. If you have an executionTimeout different than the default value you should adapt this two parameters properly to cover the max amount of execution time as possible. In a normal situation the election process in a Replica Set should take a few seconds to elect a new primary, but could take more than 60 seconds if there are problems (network, process overload, etc.)
+
+## AutoCreateTTLIndex
+If true creates a TTL index (time to live index) when session state provider is initialized. If TTL index is already created in the Sessions collection it will do nothing. **Is strongly recommended to have this parameter set to true in order of to have the session collection as clean as possible.**
+
+* Default value: true.
+* Required: no.
+
+## WriteConcern
+Sets the write concern used in all mongoDB data requests. The allowed values are "W1", "W2", "W3", "W4" and "WMAJORITY". **A value of true in Journal parameter disables this setting.**
+
+* Default value: "W1".
+* Required: no.
+
+> Points to consider:
+* **If you establish too high value could cause a general application lock.**
+* The default value ("W1") is the recommended value for this scenario.
+* Performance could decrease as higher is the value.
+* The "Unacknowledged" value is not allowed for this application because is an inappropriate for the purposes of this application -and obviously not passes the test cases. 
+
+For further information about write concern (also affects the next parameter) see: http://docs.mongodb.org/manual/core/write-concern/
+
+## Journal
+
+Specifies if write concern is Journaled or not. Possible values are true or false. Only is required the journal commit from the primary server, so true value disables the WriteConcern parameter. For further information read: http://docs.mongodb.org/manual/core/write-concern/#journaled
+
+* Default value: false.
+* Required: no.
+
+> **Please note**: Write concern in Journaled mode could affect **notably** the application performance and is observable with the test cases included in this project. Few scenarios should need this level of write ACK.
