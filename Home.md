@@ -21,4 +21,4 @@ Custom ASP.NET Session State Provider using MongoDB as the state store. For refe
 * http://msdn.microsoft.com/en-us/library/ms178588.aspx - this sample provider was used as the basis for this provider
 
 # About
-This project is based in the [original project](https://github.com/AdaTheDev/MongoDB-ASP.NET-Session-State-Store) coded by [Adrian Hills](https://github.com/AdaTheDev). Now is continued and improved by [Marc Cortada](https://github.com/MarkCBB).
+This project is based in the [original project](https://github.com/AdaTheDev/MongoDB-ASP.NET-Session-State-Store) coded by [Adrian Hills](https://github.com/AdaTheDev). Now is continued, improved and maintained by [Marc Cortada](https://github.com/MarkCBB).
