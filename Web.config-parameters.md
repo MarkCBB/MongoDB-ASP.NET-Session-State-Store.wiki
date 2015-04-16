@@ -14,12 +14,19 @@ Following you have a XML that sets all parameters to the default value. Next the
              msWaitingForAttempt="500"
              AutoCreateTTLIndex="true"
              WriteConcern="W1"
-             Journal="false" />
+             Journal="false"
+             BSONDefaultSerialize="true"
+             databaseName="SessionState2"
+             collectionName="Sessions2" />
       </providers>
     </sessionState>
     (...)
     </system.web>
 ```
+
+Notes:
+* Parameters names are not case sensitive.
+* Parameters BSONDefaultSerialize, databaseName and collectionName are added in v2.0.0.
 
 ## name
 The name of the session state provider.
@@ -56,6 +63,8 @@ Is the time in milliseconds that the session provider will wait in each retry wh
 ## AutoCreateTTLIndex
 If true creates a TTL index (time to live index) when session state provider is initialized. If TTL index is already created in the Sessions collection it will do nothing. **Is strongly recommended to have this parameter set to true in order of to have the session collection as clean as possible.**
 
+If you want to make SessionState with no expiration time set this parameter to false. In this case Session.Timeout value will not has any effect.
+
 * Default value: true.
 * Required: no.
 
@@ -81,3 +90,26 @@ Specifies if write concern is Journaled or not. Possible values are true or fals
 * Required: no.
 
 > **Please note**: Write concern in Journaled mode could affect **notably** the application performance and is observable with the test cases included in this project. Few scenarios should need this level of write ACK.
+
+## BSONDefaultSerialize (added in v2.0.0)
+
+This parameter is created for compatibility with v1.0.0. If it's true uses BSON types as a default type for serialization. If false values will be serialized as JSON (the compatibility mode).
+
+* Default value: true.
+* Required: no.
+
+> **Please note**: The JSON serialization and this parameter will be removed in next versions.
+
+## databaseName (added in v2.0.0)
+
+Sets the name of the database used to store session data.
+
+* Default value: "SessionState".
+* Required: no.
+
+## collectionName (added in v2.0.0)
+
+Sets the name of the collection used to store session data.
+
+* Default value: "Sessions".
+* Required: no.
