@@ -9,13 +9,12 @@ This project allows to use MongoDB as a Session State Store engine. Due the poss
 [See readme](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store#usage)
 
 # Improvements of the original version
-* The original version was not able to tolerate a fail of one node in a replica set, an exception was thrown when this occurred making the web application unavailable. Now, this implementation is able to wait and work with the new primary server available an established time in web.config.
-* Possibility to serialize objects using JSON.
-* The first version didn't clean the storage data. This version creates a TTL index in MongoDB that cleans the session state collection periodically deleting the expired documents. This option is parameterizable in web.config.
+* The original version was not able to tolerate a failure of one node in a replica set, an exception was thrown when this occurred making the web application unavailable. Now, this implementation is able to wait and work during the new primary server elections and work normally when the new primary is elected.
+* BSON serialization (added in v2.0.0). By this way we could index some session data in sessions collection and we would be able to monitor and manage all the opened sessions from another application.
+* The original development didn't clean the storage data. This version creates a TTL index in MongoDB that cleans the session state collection periodically deleting the expired documents. This option is parameterizable in web.config.
 
 # Next improvements and some missing capabilities
 * This version has omitted EventLog writing because has not been full tested yet. I hope to add it soon again.
-* Would be fun and powerful to insert BSON objects directly to MongoDB without conversions. By this way we could index some session data in sessions collection and we would be able to monitor and manage all the opened sessions from another application.
 
 # Further information
 Custom ASP.NET Session State Provider using MongoDB as the state store. For reference on this implementation see MSDN ref:
