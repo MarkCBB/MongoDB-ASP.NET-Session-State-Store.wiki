@@ -1,6 +1,6 @@
 Welcome to the MongoDB-ASP.NET-Session-State-Store wiki!
 
-**The current version is v2.0.0, [see compatibility details with 1.0.0.](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Compatibility-with-v1.0.0-version-in-v2.0.0-version)**
+**The current version is v2.0.0, [see compatibility details with 1.0.0.](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Release-notes-history-and-compatibility-between-versions#v200)**
 
 # Introduction
 This project allows to use MongoDB as a Session State Store engine. Due the possibility to work with some servers (called Replica Set) you'll get **high availability and the possibility to distribute the session data** of your web application across different servers. These servers could be in the same data-center allowing fault tolerance. Also you could deploy a Replica Set in a geographically distributed schema to allow better performance and fault tolerance too.
