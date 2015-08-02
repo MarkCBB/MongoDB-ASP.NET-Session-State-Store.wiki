@@ -1,0 +1,1 @@
+### This document has been moved to [here](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Release-notes-history-and-compatibility-between-versions#v200)
