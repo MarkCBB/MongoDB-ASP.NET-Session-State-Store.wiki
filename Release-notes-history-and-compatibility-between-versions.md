@@ -1,8 +1,6 @@
 ##v2.0.1
 ### Changes from v2.0.0 to version v2.0.1
 
-**Note: This version is still being release candidate.**
-
 This release changes the destination framework to 4.5 and uses the new MongoDB Driver.
 **No API changes in this release.**
 
