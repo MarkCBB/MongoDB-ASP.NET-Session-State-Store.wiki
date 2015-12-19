@@ -1,3 +1,13 @@
+##v2.1.0
+### Changes from v2.0.2 to version v2.1.0
+
+Updated MongoDB.Driver package dependency. This release has passed all test cases using MongoDB.Driver with versions between 2.0.1 and 2.2.0 (both included).
+
+##v2.0.2
+### Changes from v2.0.1 to version v2.0.2
+
+This release allows to set a value for write concern different than 1 when journaled is enabled or true.
+
 ##v2.0.1
 ### Changes from v2.0.0 to version v2.0.1
 
