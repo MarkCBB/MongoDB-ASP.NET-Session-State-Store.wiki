@@ -69,27 +69,32 @@ If you want to make SessionState with no expiration time set this parameter to f
 * Required: no.
 
 ## WriteConcern
-Sets the write concern used in all mongoDB data requests. The allowed values are "W1", "W2", "W3", "W4" and "WMAJORITY". **A value of true in Journal parameter disables this setting.**
+Sets the write concern used in all mongoDB data requests. The allowed values are "W1", "W2", "W3", "W4" and "WMAJORITY". 
 
 * Default value: "W1".
 * Required: no.
 
 > Points to consider:
+* **Until version v2.0.2 (included) a value of true in [Journal](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Web.config-parameters/#journal) parameter disables this setting.**
 * **If you establish too high value could cause a general application lock.**
 * The default value ("W1") is the recommended value for this scenario.
 * Performance could decrease as higher is the value.
-* The "Unacknowledged" value is not allowed for this application because is an inappropriate for the purposes of this application -and obviously not passes the test cases. 
+* The "Unacknowledged" value is not allowed because is an inappropriate for the purposes of this application and not passes the test cases. 
 
 For further information about write concern (also affects the next parameter) see: http://docs.mongodb.org/manual/core/write-concern/
 
 ## Journal
 
-Specifies if write concern is Journaled or not. Possible values are true or false. Only is required the journal commit from the primary server, so true value disables the WriteConcern parameter. For further information read: http://docs.mongodb.org/manual/core/write-concern/#journaled
+Specifies if write concern is Journaled or not. Possible values are true or false.
 
-* Default value: false.
+* Default value: false (recommended).
 * Required: no.
 
+For further information about write concern and journaling read: http://docs.mongodb.org/manual/core/write-concern/#journaled
+
 > **Please note**: Write concern in Journaled mode could affect **notably** the application performance and is observable with the test cases included in this project. Few scenarios should need this level of write ACK.
+
+> **Until version v2.0.2 (included) a true value of journaled means that the write concern is always 1 independently of the value set in the parameter WriteConcern.** 
 
 ## BSONDefaultSerialize (added in v2.0.0)
 
