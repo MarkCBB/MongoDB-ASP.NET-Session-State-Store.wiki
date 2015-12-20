@@ -65,7 +65,7 @@ If true creates a TTL index (time to live index). The value of the time to live 
 
 The index is created in the Sessions collection when session state provider is initialized. If the index is already created it will do nothing. **Is strongly recommended to have this parameter set to true in order of to have the session collection as clean as possible.**
 
-If you want to make SessionState with no expiration time set this parameter to false. In this case Session.Timeout value won't have any effect.
+**If you want to make SessionState with no expiration time set this parameter to false.** In this case Session.Timeout value won't have any effect.
 
 * Default value: true.
 * Required: no.
