@@ -9,7 +9,7 @@ This project allows to use MongoDB as a Session State Store engine. Due the poss
 
 # Improvements of the original version
 * **The original version was not able to tolerate a failure of one node in a replica set**. An exception was thrown when this occurred making the web application unavailable. Now, this implementation is able to wait and work normally during the new primary server elections until a new primary is elected.
-* **BSON serialization (added in v2.0.0)**. By this way the session data is indexed in BSON format into mongo collections. So from another applications we can reuse the data, monitor and manage all opened sessions.
+* **BSON serialization (added in v2.0.0)**. By this way the session data is indexed in BSON format into mongo collections. So from another applications we can reuse the data, monitor and manage all opened sessions. Also, is possible to serialize more easily more data types.
 * **The original development didn't clean the old session data**. This version creates a TTL index in MongoDB that cleans the session state collection periodically deleting the expired documents. This feature is parameterizable in web.config.
 
 # Further information
