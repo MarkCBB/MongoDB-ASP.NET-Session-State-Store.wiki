@@ -61,9 +61,11 @@ Is the time in milliseconds that the session provider will wait in each retry wh
 > **Please note**: The combination of maxUpsertAttempts and msWaitingForAttempt will define the max amount of time that one client request can be alive in the server. The default value for executionTimeout parameter in ASP.NET application is 110 seconds. So if we retry each 500 milliseconds during 220 retries means that we'll be retrying during 110 seconds. If you have an executionTimeout different than the default value you should adapt this two parameters properly to cover the max amount of execution time as possible. In a normal situation the election process in a Replica Set should take a few seconds to elect a new primary, but could take more than 60 seconds if there are problems (network, process overload, etc.)
 
 ## AutoCreateTTLIndex
-If true creates a TTL index (time to live index) when session state provider is initialized. If TTL index is already created in the Sessions collection it will do nothing. **Is strongly recommended to have this parameter set to true in order of to have the session collection as clean as possible.**
+If true creates a TTL index (time to live index). The value of the time to live is taken from Session.Timeout value.
 
-If you want to make SessionState with no expiration time set this parameter to false. In this case Session.Timeout value will not has any effect.
+The index is created in the Sessions collection when session state provider is initialized. If the index is already created it will do nothing. **Is strongly recommended to have this parameter set to true in order of to have the session collection as clean as possible.**
+
+If you want to make SessionState with no expiration time set this parameter to false. In this case Session.Timeout value won't have any effect.
 
 * Default value: true.
 * Required: no.
