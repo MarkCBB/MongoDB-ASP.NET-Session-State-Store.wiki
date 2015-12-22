@@ -1,3 +1,10 @@
+##v3.0.0
+### Changes from v2.1.0 to version v3.0.0
+
+This version removes the dependency with Newtonsoft.Json package and also removes the compatibility with Json serialization. From this version all data are serialized as BSON value.
+
+The parameter BSONDefaultSerialize is no longer available.
+
 ##v2.1.0
 ### Changes from v2.0.2 to version v2.1.0
 
