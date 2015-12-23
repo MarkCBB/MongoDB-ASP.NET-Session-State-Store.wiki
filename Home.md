@@ -1,6 +1,6 @@
 **Welcome to the MongoDB-ASP.NET-Session-State-Store wiki!**
 
-**The current version is v2.1.0, [see the details](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Release-notes-history-and-compatibility-between-versions#v210)**
+**The current version is v3.0.0, [see the details](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Release-notes-history-and-compatibility-between-versions#v300)**
 
 **To install or deploy [see readme](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store#usage)**
 
