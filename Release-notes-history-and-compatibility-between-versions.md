@@ -1,7 +1,7 @@
 ##v3.1.0
 ###Changes from v3.0.0 to version v3.1.0
 
-This version enables to set a value of applicationName different than the name of ApplicationVirtualPath (Git issue #3).
+This version enables to set a value of [applicationName](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Web.config-parameters#applicationname-added-in-v310) different than the name of ApplicationVirtualPath (Git issue #3).
 
 Now you can share the session data across different applications. Please note that, even that it's quite difficult and improbable, a sessionId collision could occur between different applications. Also, in each application you'll must set the same application name in the web.config.
 
