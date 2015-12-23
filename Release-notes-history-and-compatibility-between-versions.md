@@ -1,3 +1,10 @@
+##v3.1.0
+###Changes from v3.0.0 to version v3.1.0
+
+This version enables to set a value of applicationName different than the name of ApplicationVirtualPath (Git issue #3).
+
+Now you can share the session data across different applications. Please note that, even that it's quite difficult and improbable, a sessionId collision could occur between different applications. Also, you'll must set the same application name in the web.config in each application.
+
 ##v3.0.0
 ### Changes from v2.1.0 to version v3.0.0
 
