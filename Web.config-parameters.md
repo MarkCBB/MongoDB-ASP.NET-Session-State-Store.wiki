@@ -122,3 +122,12 @@ Sets the name of the collection used to store session data.
 
 * Default value: "Sessions".
 * Required: no.
+
+## applicationName (added in v3.1.0)
+
+Sets the application name. This value -in addition with SessionID- is used to generate the _id field of every session document stored in the Sessions collection.
+
+Now you can share the session data across different applications. Please note that, even that it's quite difficult and improbable, a sessionId collision could occur between different applications. Also, in each application you'll must set the same application name in the web.config.
+
+* Default value: System.Web.Hosting.HostingEnvironment.ApplicationVirtualPath
+* Required: no.
