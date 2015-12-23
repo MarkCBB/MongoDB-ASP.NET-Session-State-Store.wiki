@@ -98,7 +98,9 @@ For further information about write concern and journaling read: http://docs.mon
 
 > **Until version v2.0.2 (included) a true value of journaled means that the write concern is always 1 independently of the value set in the parameter WriteConcern.** 
 
-## BSONDefaultSerialize (added in v2.0.0)
+## BSONDefaultSerialize (added in v2.0.0 and removed in v3.0.0)
+
+**This parameter is no longer available, was available in versions 2.X.X**
 
 This parameter is created for compatibility with v1.0.0. If it's true uses BSON types as a default type for serialization. If false values will be serialized as JSON (the compatibility mode).
 
