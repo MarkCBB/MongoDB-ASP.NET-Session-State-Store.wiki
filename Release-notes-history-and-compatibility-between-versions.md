@@ -1,7 +1,7 @@
 ##v3.1.0
 ###Changes from v3.0.0 to version v3.1.0
 
->(Updated 2016-01-22) **A problem has been found using the latest version of MongoDB driver allowed in this package (type not found exception).** The next package will fix this allowing another range of versions. All versions of this range will be tested. Also, to solve this issue urgently you can download the previous released nuget package.
+>(Updated 2016-01-22) **A problem has been found using the latest version (2.2.0) of MongoDB driver allowed in this package (type not found exception).** The next package will fix this allowing another range of versions. All versions of this range will be tested. Also, to solve this issue urgently you can download the previous released nuget package.
 
 This version enables to set a value of [applicationName](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Web.config-parameters#applicationname-added-in-v310) different than the name of ApplicationVirtualPath (Git issue #3).
 
