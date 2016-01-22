@@ -2,7 +2,7 @@
 
 **The current version is v3.1.0, [see the details](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Release-notes-history-and-compatibility-between-versions#v310)**
 
->(Updated 2016-01-22) **A problem has been found using the latest version of MongoDB driver allowed in this package (type not found exception).** The next package will fix this allowing another range of versions. All versions of this range will be tested. Also, to solve this issue urgently you can download the previous released nuget package.
+>(Updated 2016-01-22) **A problem has been found using the latest version (2.2.0) of MongoDB driver allowed in this package (type not found exception).** The next package will fix this allowing another range of versions. All versions of this range will be tested. Also, to solve this issue urgently you can download the previous released nuget package.
 
 **To install or deploy [see readme](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store#usage)**
 
