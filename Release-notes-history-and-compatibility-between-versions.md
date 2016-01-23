@@ -9,8 +9,6 @@ Also, the problem with some versions of the dependency with MongoDB driver have 
 ##v3.1.0
 ###Changes from v3.0.0 to version v3.1.0
 
->(Updated 2016-01-22) **A problem has been found using the latest version (2.2.0) of MongoDB driver allowed in this package (type not found exception).** The next package will fix this issue allowing another range of versions. All versions of this range will be tested. Also, to solve this issue urgently you can download the previous released nuget package.
-
 This version enables to set a value of [applicationName](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Web.config-parameters#applicationname-added-in-v310) different than the name of ApplicationVirtualPath (Git issue #3).
 
 Now you can share the session data across different applications. Please note that, even that it's quite difficult and improbable, a sessionId collision could occur between different applications. Also, in each application you'll must set the same application name in the web.config.
