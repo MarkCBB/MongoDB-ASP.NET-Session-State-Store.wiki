@@ -29,7 +29,7 @@ Following you have a XML that sets all parameters to the default value. Next the
 Please note:
 * Parameter names are not case sensitive.
 
-##SerializationType
+##SerializationType (added in v3.2.0)
 Type of serialization used to serialize the session data. The allowed values are: "BSON" or "RAW".  
 For further detail of both types of serialization [read this document](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Types-of-serialization).
 
