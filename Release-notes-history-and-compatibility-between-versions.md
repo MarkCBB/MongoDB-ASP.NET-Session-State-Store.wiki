@@ -1,7 +1,7 @@
 ##v3.2.0
 ###Changes from v3.1.0 to version v3.2.0
 
-This version adds the possibility to serialize the data in RAW format in addition to Bson serialization format (Git issue #5).
+This version adds the possibility to serialize the data in RAW format in addition to Bson serialization format (Git issue #5). Thanks to [judowalker](https://github.com/judowalker) for the valuable suggestion and comments.  
 The compatibility with previous versions is guaranteed and for current deployments no changes are needed.
 By default this provider will use the same serialization as usual.
 Also, the problem with some versions of the dependency with MongoDB driver have been solved. All versions allowed have passed the test cases.
