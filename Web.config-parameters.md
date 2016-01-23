@@ -31,7 +31,7 @@ Please note:
 
 ##SerializationType
 Type of serialization used to serialize the session data. The allowed values are: "BSON" or "RAW".  
-For further detail of both types of serialization [read this](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Types-of-serialization).
+For further detail of both types of serialization [read this document](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Types-of-serialization).
 
 * Default value: BSON.
 * Required: no.
