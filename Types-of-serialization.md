@@ -1,5 +1,7 @@
 This Session State provider allows two types of serialization: RAW or BSON. Each of these have different behaviors detailed in the following table. Also you can see how looks like a session object serialized in every format at the end of this document.
 
+The parameter SerializationType defines in which format will work this controller. [Read the documentation about this parameter.](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Web.config-parameters#serializationtype-added-in-v320)
+
 ##Comparison table
 
 Description | RAW | BSON
