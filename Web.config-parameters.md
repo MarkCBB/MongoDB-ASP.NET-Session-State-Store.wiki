@@ -17,16 +17,24 @@ Following you have a XML that sets all parameters to the default value. Next the
              Journal="false"
              BSONDefaultSerialize="true"
              databaseName="SessionState2"
-             collectionName="Sessions2" />
+             collectionName="Sessions2" 
+             SerializationType="BSON"
+             applicationName="ApplicationName" />
       </providers>
     </sessionState>
     (...)
     </system.web>
 ```
 
-Notes:
-* Parameters names are not case sensitive.
-* Parameters BSONDefaultSerialize, databaseName and collectionName are added in v2.0.0.
+Please note:
+* Parameter names are not case sensitive.
+
+##SerializationType
+Type of serialization used to serialize the session data. The allowed values are: "BSON" or "RAW".  
+For further detail of both types of serialization [read this](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Types-of-serialization).
+
+* Default value: BSON.
+* Required: no.
 
 ## name
 The name of the session state provider.
