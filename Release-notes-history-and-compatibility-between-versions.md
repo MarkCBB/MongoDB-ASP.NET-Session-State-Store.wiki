@@ -1,3 +1,18 @@
+##v4.0.0
+###Changes from v3.2.0 to version v4.0.0
+
+This is a major release that **implies some changes in the destination solution**.
+
+The class with static extension methods is now included in the assembly and the helper file will not be longer provided in the package.
+
+This implies:
+
+**For developers that are currently working with the helpers and are using this methods without modifications, the only action that must be taken is to remove the file in the solution.** Otherwise the solution won't compile due the duplicate type definition. Once the helper file is deleted the solution will compile and work as usual.
+
+For developers that have made some modifications in the code file must:
+* Remove the file in the solution saving the changes to implement those changes in another place.
+* These modifications must be implemented extending a subclass of an interface or extending and overriding the methods in the base class that contains the helpers implementations. The customization feature is still available but the way to do it has changed. [Follow these instructions to customize the helpers](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/wiki/Customizing-the-helpers).
+
 ##v3.2.0
 ###Changes from v3.1.0 to version v3.2.0
 
