@@ -6,7 +6,7 @@ If you want to personalize only some methods provided in the package you can ove
 
 Once you have your own class **you must load an instance of this class when the application is loaded**. To do that you have to call this provided method: ```System.Web.Mvc.MongoSessionUserHelpersMvc.SetHelper(new <YourPersonalizedClass>());``` You should do it in the ```Application_Start``` event available in [Global.asax.cs](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/blob/master/TestApplication_PersonalizedHelpers/Global.asax.cs) file.
 
-**Never call this method when the application is running** (for example inside a Controller) because is not thread safe because:
+**Never call this method when the application is running** (for example inside a Controller) because is not thread safe due the following reasons:
 
 * To set helpers only is needed when the application is loaded.
 * To make it thread safe has a cost in performance.
