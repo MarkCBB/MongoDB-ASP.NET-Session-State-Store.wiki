@@ -8,7 +8,7 @@ Once you have your own class **you must load an instance of this class when the 
 
 **Never call this method when the application is running** (for example inside a Controller) because is not thread safe due the following reasons:
 
-* To set helpers only is needed when the application is loaded.
+* To set helpers only is needed when the application is loaded (main reason).
 * To make it thread safe has a cost in performance.
 * A thread safe implementation is more complex. 
 
