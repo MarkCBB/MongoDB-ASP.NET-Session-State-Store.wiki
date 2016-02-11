@@ -1,4 +1,4 @@
-Since version v4.0.0 the helper file is not longer provided. But the personalization of the helpers implementation is still possible and this is the workaround to do it.
+Since version v4.0.0 the helper file is not longer provided. But the personalization of the helpers implementation is still possible. This is the workaround to do it.
 
 In case of a full personalization you can implement the interface [MongoSessionStateStore.SessionHelpers.ISessionHelper](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/blob/master/MongoSessionStateStore/SessionHelpers/ISessionHelper.cs) in your own class.
 
