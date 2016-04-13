@@ -4,11 +4,11 @@ In case of a full personalization you can implement the interface [MongoSessionS
 
 If you want to personalize only some methods provided in the package you can override only the methods that you need. In this scenario extend the class [MongoSessionStateStore.SessionHelpers.SessionHelper](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/blob/master/MongoSessionStateStore/SessionHelpers/SessionHelper.cs) and override those methods that you need. All methods of this class are declared as virtual, so you can rewrite every method that you want.
 
-Once you have your own class **you must load an instance of this class when the application is loaded**. To do that you have to call this provided method: ```System.Web.Mvc.MongoSessionUserHelpersMvc.SetHelper(new <YourPersonalizedClass>());``` You should do it in the ```Application_Start``` event available in [Global.asax.cs](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/blob/master/TestApplication_PersonalizedHelpers/Global.asax.cs) file.
+Once you have your own class **you must load only one instance of this class when the application is loaded**. To do that you have to call this provided method: ```System.Web.Mvc.MongoSessionUserHelpersMvc.SetHelper(new <YourPersonalizedClass>());``` You should do it in the ```Application_Start``` event available in [Global.asax.cs](https://github.com/MarkCBB/MongoDB-ASP.NET-Session-State-Store/blob/master/TestApplication_PersonalizedHelpers/Global.asax.cs) file.
 
 **Never call this method when the application is running** (for example inside a Controller) because is not thread safe due the following reasons:
 
-* To set helpers only is needed when the application is loaded (main reason).
+* To set helpers is only needed when the application is loaded (main reason).
 * To make it thread safe has a cost in performance.
 * A thread safe implementation is more complex. 
 
