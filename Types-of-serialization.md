@@ -12,7 +12,7 @@ Works well with nullable values | Yes | No, some troubles has been found with th
 Sharing data across aplications | Possible but the application must know the serialization format to deserialize | Possible using any MongoDB driver even in different frameworks (Java, Ruby...)
 Deserialization without knowledge of the type used | You'll get an object of type ```UnSerializedItem``` with a property called ```SerializedString``` that contains the serialized string | Not tested
 
-##How looks like a serialized item
+##How looks a serialized item
 ###BSON
 Following is possible to see how MongoDB outputs a session document stored in the database using the BSON format to serialize. This document has 3 session values. The value named ```value``` and ```value3``` are objects. The value named ```value2``` is an integer.
 ``` 
