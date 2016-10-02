@@ -1,3 +1,10 @@
+##v4.2.0
+###Changes from v4.1.0 to version v4.2.0
+
+This release allows to install the latest version available of MongoDB.Driver. All test cases were passed.
+Since this version the package will be opened to newer versions.
+If some test case fails with some future release of mongoDB driver the dependencies will be updated properly.
+
 ##v4.1.0
 ###Changes from v4.0.0 to version v4.1.0
 
