@@ -1,3 +1,8 @@
+##v4.2.1
+###Changes from v4.2.0 to version v4.2.1
+
+This release fixes a non desired lock when some process tries to access to session data in read only mode. Git issue #9
+
 ##v4.2.0
 ###Changes from v4.1.0 to version v4.2.0
 
