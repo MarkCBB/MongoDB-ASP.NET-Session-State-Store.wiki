@@ -1,3 +1,8 @@
+## v4.3.0
+### Changes from v4.2.1 to version v4.3.0
+
+This release implements performance improvements. The test cases implemented in the project TestApplicationv2_0 are able to create 21.024 sessions using this release instead of 17.024 sessions using the previous one. Both performance tests did run during the same time and environment.
+
 ## v4.2.1
 ### Changes from v4.2.0 to version v4.2.1
 
